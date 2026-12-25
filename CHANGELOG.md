@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.1] - 2026-12-25
+
+### Changed
+
+- Relicensed from `GPL-3.0-or-later` to `MPL-2.0`.
+- Removed `All Rights reserved` from the source file headers, which contradicted the license.
+- Publish to `https://upm.wtfgames.com.ua/`.
+
+### ci
+- Added the publish workflow, run on the GitHub release `published` event.
+
 ## [2.0.0] - 2026-07-20
 
 ### Changed
