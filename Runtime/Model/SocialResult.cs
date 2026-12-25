@@ -3,7 +3,7 @@
 // HephaestusMobileSocial
 //
 // Created by Serhii Chechui
-// Copyright © 2021 WTFGames. All Rights reserved.
+// Copyright © 2021 WTFGames.
 
 namespace WTFGames.Hephaestus.MobileSocialSystem
 {
