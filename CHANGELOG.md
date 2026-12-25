@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Relicensed from `GPL-3.0-or-later` to `MPL-2.0`.
+
 ## [2.0.0] - 2026-07-20
 
 ### Changed

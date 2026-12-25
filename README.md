@@ -58,3 +58,10 @@ On platforms without a backend, bind `NullMobileSocialService`. Every call then 
 Implement `IMobileSocialService`, `ILeaderboardService` and `IAchievementService`, keeping all
 platform SDK types internal to the implementation, and bind your implementation per platform in
 your project's DI installer.
+
+## License
+
+Copyright (C) 2021-2026 Serhii Chechui (WTFGames).
+
+Hephaestus Mobile Social is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/)
+(`MPL-2.0`). See [LICENSE.md](LICENSE.md) for the full text.
